@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이도수학 | 불광동 중·고등 수학 소수정예</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--navy:#17233f;--navy2:#22305a;--or:#bf4e0a;--or2:#a24206;--orInk:#b8500a;--soft:#f6f7f9;--line:#e3e6ec;--ink:#141a2a;--sub:#566074;--mute:#677085}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+::selection{background:#ffd9bd}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:8px;height:52px;padding:0 26px;border-radius:999px;font-size:16px;font-weight:700;font-family:inherit;border:0;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.btn.o{background:var(--or);color:#fff}.btn.o:hover{background:var(--or2)}
+.btn.w{border:1px solid rgba(255,255,255,.4);color:#fff}.btn.w:hover{border-color:#fff}
+.btn.n{background:var(--navy);color:#fff}.btn.n:hover{background:#0e1730}
+
+.notice{background:var(--or);color:#fff;font-size:15px;font-weight:600}
+.notice a{display:flex;justify-content:center;align-items:center;gap:8px;height:44px;padding:0 16px}
+.notice b{font-weight:800}
+.hd{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hd .wrap{display:flex;align-items:center;height:72px;gap:40px}
+.logo{display:flex;align-items:baseline;gap:8px;font-size:22px;font-weight:800;letter-spacing:-.04em;color:var(--navy)}
+.logo small{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:0}
+.nav{display:flex;gap:30px;font-weight:600;color:#384157}
+.nav a:hover{color:var(--navy)}
+.hd .r{margin-left:auto;display:flex;align-items:center;gap:18px}
+.hd .tel{font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}
+.hd .btn{height:42px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:8px;color:var(--navy)}
+.burger svg{width:24px;height:24px}
+
+.hero{background:#161d2c;color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:end;min-height:600px}
+.hero .tx{align-self:center;padding:72px 0}
+.hero .who{font-size:16px;color:#b9c2d6}
+.hero .who b{color:#fff}
+.hero h1{font-size:58px;line-height:1.25;font-weight:800;letter-spacing:-.045em;margin-top:18px}
+.hero h1 em{font-style:normal;color:#ff8a33}
+.hero p{font-size:18px;color:#c4cbdb;margin-top:20px}
+.hero .acts{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+.hero .ph{height:600px;position:relative}
+.hero .ph img{object-position:50% 20%}
+.hero .ph:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#161d2c 0,rgba(22,29,44,0) 30%)}
+
+.nums{background:var(--navy)}
+.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr);color:#fff}
+.nums div{padding:30px 0}
+.nums div+div{padding-left:32px;border-left:1px solid var(--navy2)}
+.nums b{font-size:34px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.nums b small{font-size:18px;margin-left:2px}
+.nums span{display:block;font-size:14px;color:#aab4c9}
+
+section{padding:112px 0}
+.h2{font-size:38px;font-weight:800;letter-spacing:-.04em;line-height:1.3;color:var(--navy)}
+.h2 em{font-style:normal;color:var(--orInk)}
+.lead{font-size:17px;color:var(--sub);margin-top:12px}
+
+/* features */
+.feat{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.feat .ph{aspect-ratio:4/5;border-radius:16px;overflow:hidden;position:sticky;top:112px}
+.fl{list-style:none;margin-top:36px}
+.fl li{display:grid;grid-template-columns:56px 1fr;gap:4px 20px;padding:28px 0;border-top:1px solid var(--line)}
+.fl li:last-child{border-bottom:1px solid var(--line)}
+.fl .k{grid-row:span 2;font-size:15px;font-weight:800;color:var(--orInk);padding-top:3px}
+.fl h3{font-size:21px;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.fl p{color:var(--sub)}
+
+/* curriculum */
+.cur{background:var(--soft)}
+.ctabs{display:flex;gap:8px;margin-top:36px;flex-wrap:wrap}
+.ctabs button{font:inherit;font-weight:700;font-size:15px;height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.ctabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.cpanel{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cpanel[hidden]{display:none}
+.cpanel table{width:100%;border-collapse:collapse}
+.cpanel th{background:#fbfbfc;font-size:14px;color:var(--mute);font-weight:600;text-align:left;padding:14px 24px;border-bottom:1px solid var(--line)}
+.cpanel td{padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:top}
+.cpanel tr:last-child td{border-bottom:0}
+.cpanel td:first-child{font-weight:800;color:var(--navy);white-space:nowrap;width:120px}
+.cpanel td:nth-child(3){color:var(--sub);font-size:15px}
+
+/* results */
+.res .wrap{display:grid;grid-template-columns:4fr 7fr;gap:64px;align-items:start}
+.rt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.rt th{font-size:13px;color:var(--mute);font-weight:600;text-align:left;padding:12px 8px;border-bottom:2px solid var(--navy)}
+.rt td{padding:16px 8px;border-bottom:1px solid var(--line);font-size:16px}
+.rt td.up{font-weight:800;color:var(--orInk);text-align:right}
+.rt th:last-child{text-align:right}
+.rt .arrow{color:var(--mute);margin:0 6px}
+.rnote{font-size:13px;color:var(--mute);margin-top:14px}
+.quote{margin-top:36px;background:var(--soft);border-radius:16px;padding:28px}
+.quote q{display:block;font-size:18px;font-weight:600;line-height:1.6;color:var(--navy);quotes:"“" "”"}
+.quote span{display:block;font-size:14px;color:var(--mute);margin-top:12px}
+
+/* timetable */
+.tt{background:var(--soft)}
+.acc{margin-top:36px;display:grid;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:20px 24px;font-weight:800;font-size:18px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary .seat{margin-left:auto;font-size:14px;font-weight:700;color:var(--orInk)}
+summary .seat.full{color:var(--mute)}
+summary svg{transition:transform .2s;color:var(--mute)}
+details[open] summary svg{transform:rotate(180deg)}
+details table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+details td{padding:14px 24px;border-top:1px solid var(--line)}
+details td:last-child{text-align:right;color:var(--sub)}
+
+/* teacher */
+.tch .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.tch .ph{aspect-ratio:4/3;border-radius:16px;overflow:hidden}
+.tch ul{list-style:none;margin-top:24px;display:grid;gap:8px;color:#384157}
+.tch li{display:flex;gap:10px}
+.tch li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--or);margin-top:10px;flex:none}
+
+/* reserve */
+.rsv{background:var(--navy);color:#fff}
+.rsv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.rsv .h2{color:#fff}
+.rsv .lead{color:#b4bdd0}
+.ways{margin-top:32px;display:grid;gap:10px}
+.ways a{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:12px;background:var(--navy2);transition:background-color .2s}
+.ways a:hover{background:#2c3c6c}
+.ways strong{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.ways span{font-size:13px;color:#aab4c9}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:32px;display:grid;gap:16px}
+label{display:grid;gap:8px;font-size:14px;font-weight:700;color:#384157}
+input,select{font:inherit;font-size:16px;font-weight:400;height:50px;padding:0 14px;border:1px solid #cfd4de;border-radius:10px;color:var(--ink);background:#fff}
+input:focus,select:focus{outline:0;border-color:var(--navy);box-shadow:0 0 0 3px rgba(23,35,63,.12)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.days{display:flex;gap:6px;flex-wrap:wrap}
+.days input{position:absolute;opacity:0;pointer-events:none}
+.days span{display:inline-grid;place-items:center;width:46px;height:42px;border:1px solid #cfd4de;border-radius:10px;font-weight:600;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.days input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.days input:focus-visible+span{outline:2px solid var(--or);outline-offset:2px}
+.done{font-size:14px;color:var(--sub);min-height:20px}
+
+footer{background:#0f1628;color:#8790a3;font-size:13px;padding:44px 0 56px;line-height:1.9}
+footer b{color:#e2e6ee;font-size:17px;display:block;margin-bottom:8px}
+footer .note{color:#8790a3;margin-top:12px}
+
+.quick{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:15;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(20,26,42,.1);overflow:hidden;width:76px}
+.quick a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 4px;font-size:12px;font-weight:700;color:#384157;border-top:1px solid var(--line);transition:background-color .2s}
+.quick a:first-child{border-top:0;background:var(--or);color:#fff}
+.quick a:hover:not(:first-child){background:var(--soft)}
+.quick svg{width:20px;height:20px}
+.mbar,.mnav{display:none}
+
+@media (max-width:1100px){.quick{display:none}}
+@media (max-width:900px){
+ .notice a{font-size:14px;height:40px}
+ .nav,.hd .r{display:none}
+ .burger{display:block}
+ .hd .wrap{height:60px}
+ .hero .wrap{grid-template-columns:1fr;min-height:0}
+ .hero .tx{padding:36px 0 32px;order:2}
+ .hero .ph{height:320px;margin:0 -24px}
+ .hero .ph:before{background:linear-gradient(0deg,#161d2c 0,rgba(22,29,44,0) 40%)}
+ .hero h1{font-size:34px;margin-top:12px}
+ .hero p{font-size:16px}
+ .hero .acts{flex-direction:column;align-items:stretch}.hero .acts .btn{justify-content:center}
+ .nums .wrap{grid-template-columns:1fr 1fr 1fr}
+ .nums div{padding:20px 0}
+ .nums div+div{padding-left:12px}
+ .nums b{font-size:22px}
+ .nums b small{font-size:13px}
+ .nums span{font-size:12px}
+ section{padding:72px 0}
+ .h2{font-size:27px}
+ .feat,.res .wrap,.tch .wrap,.rsv .wrap{grid-template-columns:1fr;gap:36px}
+ .feat .ph{position:static;aspect-ratio:16/10}
+ .fl li{grid-template-columns:40px 1fr;gap:4px 12px}
+ .fl h3{font-size:18px}
+ .cpanel td,.cpanel th{padding:14px 16px}
+ .cpanel th:nth-child(3),.cpanel td:nth-child(3){display:none}
+ .cpanel td:first-child{width:auto}
+ summary{padding:18px;font-size:16px}
+ details td{padding:12px 18px}
+ form{padding:22px}
+ footer{padding-bottom:110px}
+ .mbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:700;color:#384157}
+ .mbar a.o{background:var(--or);color:#fff}
+ .mbar svg{width:20px;height:20px}
+ .mnav{position:fixed;top:100px;left:0;right:0;z-index:19;background:#fff;padding:0 24px 20px;border-bottom:1px solid var(--line)}
+ .mnav.open{display:grid}
+ .mnav a{padding:15px 0;font-weight:700;border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+ <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+ <symbol id="pen" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+ <symbol id="sms" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+ <symbol id="blog" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<div class="notice"><a href="#time"><b>2027 겨울방학 특강</b> 접수 중 · 12월 29일 개강 <svg class="i"><use href="#arrow"/></svg></a></div>
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#">이도수학<small>불광동</small></a>
+ <nav class="nav" aria-label="주 메뉴"><a href="#why">학원 소개</a><a href="#cur">수업 안내</a><a href="#result">성적 향상 사례</a><a href="#time">시간표</a><a href="#teacher">원장 소개</a></nav>
+ <div class="r"><a class="tel" href="tel:0200000000">02-000-0000</a><a class="btn o" href="#reserve">레벨테스트 예약</a></div>
+ <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#why">학원 소개</a><a href="#cur">수업 안내</a><a href="#result">성적 향상 사례</a><a href="#time">시간표</a><a href="#teacher">원장 소개</a></nav>
+
+<main>
+<section class="hero" style="padding:0"><div class="wrap">
+ <div class="tx">
+  <p class="who">대표원장 <b>이도윤</b> · 중1–고2 수학</p>
+  <h1>오답을 끝까지 잡는<br>불광동 <em>이도수학</em></h1>
+  <p>한 반 8명. 틀린 문제는 다시 풀어 맞힐 때까지 원장이 직접 확인합니다.</p>
+  <div class="acts">
+   <a class="btn o" href="#reserve">레벨테스트 예약 <svg class="i"><use href="#arrow"/></svg></a>
+   <a class="btn w" href="#time">겨울방학 시간표</a>
+  </div>
+ </div>
+ <div class="ph"><img src="../../img/ido-hero.jpg" alt="안경을 쓴 대표원장 이도윤"></div>
+</div></section>
+
+<div class="nums"><div class="wrap">
+ <div><b>8<small>명</small></b><span>반 정원</span></div>
+ <div><b>주 2<small>회</small></b><span>오답 클리닉</span></div>
+ <div><b>+14<small>점</small></b><span>2026 2학기 기말 평균 상승</span></div>
+</div></div>
+
+<section id="why"><div class="wrap feat">
+ <div class="ph"><img src="../../img/ido-study.jpg" alt="창가 책상에서 문제를 푸는 학생" loading="lazy"></div>
+ <div>
+  <h2 class="h2">이도수학이 <em>다른 네 가지</em></h2>
+  <p class="lead">숙제를 내주는 학원보다 숙제를 끝까지 봐주는 학원이 되려고 합니다</p>
+  <ul class="fl">
+   <li><span class="k">오답</span><h3>틀린 문제는 다시 풀어야 집에 갑니다</h3><p>수업 끝나고 20분, 그날 틀린 문제를 원장 앞에서 다시 풉니다.</p></li>
+   <li><span class="k">내신</span><h3>학교별 기출로 시험 4주 전부터 준비</h3><p>연서중·선일여고·대성고 최근 5년 기출을 단원별로 묶어 풉니다.</p></li>
+   <li><span class="k">보고</span><h3>매주 토요일, 학부모님께 학습 문자</h3><p>출결, 숙제 완료율, 이번 주 오답 수를 한 장으로 보내 드립니다.</p></li>
+   <li><span class="k">보강</span><h3>결석한 수업은 평일 저녁에 보강</h3><p>학교 행사로 빠져도 진도가 밀리지 않게 따로 잡아 드립니다.</p></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="cur" id="cur"><div class="wrap">
+ <h2 class="h2">학년별 수업 안내</h2>
+ <p class="lead">레벨테스트 결과에 따라 같은 학년 안에서 반을 나눕니다</p>
+ <div class="ctabs" role="tablist">
+  <button role="tab" aria-selected="false" aria-controls="g1">중1</button>
+  <button role="tab" aria-selected="true" aria-controls="g2">중2</button>
+  <button role="tab" aria-selected="false" aria-controls="g3">중3</button>
+  <button role="tab" aria-selected="false" aria-controls="g4">고1</button>
+  <button role="tab" aria-selected="false" aria-controls="g5">고2</button>
+ </div>
+ <div class="cpanel" id="g1" role="tabpanel" hidden><table><tr><th>기간</th><th>진도</th><th>교재</th></tr><tr><td>1–2월</td><td>중1-1 정수와 유리수, 문자와 식</td><td>개념원리, 자체 오답노트</td></tr><tr><td>3–4월</td><td>중1-1 일차방정식, 좌표평면</td><td>쎈, 학교 기출</td></tr><tr><td>5–6월</td><td>1학기 기말 대비</td><td>학교별 기출 묶음</td></tr></table></div>
+ <div class="cpanel" id="g2" role="tabpanel"><table><tr><th>기간</th><th>진도</th><th>교재</th></tr><tr><td>1–2월</td><td>중2-1 유리수와 순환소수, 식의 계산, 연립방정식</td><td>개념원리, 자체 오답노트</td></tr><tr><td>3–4월</td><td>중2-1 일차함수, 1학기 중간 대비</td><td>쎈, 연서중 기출 5개년</td></tr><tr><td>5–6월</td><td>중2-1 기말 대비, 중2-2 예습</td><td>학교별 기출 묶음</td></tr><tr><td>7–8월</td><td>중2-2 도형의 성질, 확률</td><td>일품, 자체 서술형 문제</td></tr></table></div>
+ <div class="cpanel" id="g3" role="tabpanel" hidden><table><tr><th>기간</th><th>진도</th><th>교재</th></tr><tr><td>1–2월</td><td>중3-1 제곱근, 인수분해, 이차방정식</td><td>개념원리</td></tr><tr><td>3–8월</td><td>중3 내신 + 고1 공통수학 선행</td><td>쎈, 수학의 바이블</td></tr></table></div>
+ <div class="cpanel" id="g4" role="tabpanel" hidden><table><tr><th>기간</th><th>진도</th><th>교재</th></tr><tr><td>1–2월</td><td>공통수학1 다항식, 방정식과 부등식</td><td>수학의 정석, 자체 오답노트</td></tr><tr><td>3–6월</td><td>학교별 내신 대비</td><td>선일여고·대성고 기출 5개년</td></tr></table></div>
+ <div class="cpanel" id="g5" role="tabpanel" hidden><table><tr><th>기간</th><th>진도</th><th>교재</th></tr><tr><td>1–2월</td><td>대수, 미적분Ⅰ 개념 완성</td><td>수학의 정석, 기출 분석</td></tr><tr><td>3–6월</td><td>내신 + 모의고사 대비</td><td>학교별 기출, 평가원 기출</td></tr></table></div>
+</div></section>
+
+<section class="res" id="result"><div class="wrap">
+ <div>
+  <h2 class="h2">2026년 2학기<br>기말고사 결과</h2>
+  <p class="lead">이도수학에서 6개월 이상 다닌 학생 기준입니다</p>
+  <div class="quote"><q>예전엔 틀린 문제를 그냥 넘겼는데, 여기선 다시 맞힐 때까지 남아요. 처음엔 싫었는데 시험 보니까 그 문제들이 나왔어요.</q><span>선일여고 1학년 학생</span></div>
+ </div>
+ <div>
+  <table class="rt">
+   <thead><tr><th>학교</th><th>학년</th><th>학생</th><th>점수 변화</th><th>상승</th></tr></thead>
+   <tbody>
+    <tr><td>연서중</td><td>중2</td><td>김○○</td><td>62<span class="arrow">→</span>91</td><td class="up">+29</td></tr>
+    <tr><td>선일여고</td><td>고1</td><td>박○○</td><td>58<span class="arrow">→</span>84</td><td class="up">+26</td></tr>
+    <tr><td>대성고</td><td>고1</td><td>최○○</td><td>71<span class="arrow">→</span>92</td><td class="up">+21</td></tr>
+    <tr><td>불광중</td><td>중3</td><td>이○○</td><td>80<span class="arrow">→</span>100</td><td class="up">+20</td></tr>
+    <tr><td>연서중</td><td>중1</td><td>정○○</td><td>75<span class="arrow">→</span>93</td><td class="up">+18</td></tr>
+    <tr><td>대성고</td><td>고2</td><td>한○○</td><td>66<span class="arrow">→</span>81</td><td class="up">+15</td></tr>
+   </tbody>
+  </table>
+  <p class="rnote">학생·학부모 동의를 받아 이름을 가리고 올립니다.</p>
+ </div>
+</div></section>
+
+<section class="tt" id="time"><div class="wrap">
+ <h2 class="h2">2027 겨울방학 시간표</h2>
+ <p class="lead">12월 29일(월) 개강 · 8주 과정 · 반별 정원 8명</p>
+ <div class="acc">
+  <details open><summary>중2 내신 완성반<span class="seat">3자리 남음</span><svg class="i"><use href="#down"/></svg></summary><table><tr><td>월·수·금</td><td>오후 2:00–4:30</td></tr><tr><td>오답 클리닉</td><td>화·목 오후 3:00–4:00</td></tr><tr><td>수강료</td><td>월 38만 원 (교재비 별도)</td></tr></table></details>
+  <details><summary>중3 고등 대비반<span class="seat">2자리 남음</span><svg class="i"><use href="#down"/></svg></summary><table><tr><td>월·수·금</td><td>오후 5:00–7:30</td></tr><tr><td>오답 클리닉</td><td>화·목 오후 5:00–6:00</td></tr><tr><td>수강료</td><td>월 42만 원 (교재비 별도)</td></tr></table></details>
+  <details><summary>고1 공통수학반<span class="seat full">마감 · 대기 접수</span><svg class="i"><use href="#down"/></svg></summary><table><tr><td>화·목·토</td><td>오후 1:00–4:00</td></tr><tr><td>수강료</td><td>월 48만 원 (교재비 별도)</td></tr></table></details>
+  <details><summary>고2 대수·미적분반<span class="seat">4자리 남음</span><svg class="i"><use href="#down"/></svg></summary><table><tr><td>화·목·토</td><td>오후 5:00–8:00</td></tr><tr><td>수강료</td><td>월 52만 원 (교재비 별도)</td></tr></table></details>
+ </div>
+</div></section>
+
+<section class="tch" id="teacher"><div class="wrap">
+ <div class="ph"><img src="../../img/ido-class.jpg" alt="책상이 가지런한 밝은 강의실"></div>
+ <div>
+  <h2 class="h2">대표원장 이도윤</h2>
+  <p class="lead">“수학은 머리보다 끝까지 붙잡는 습관에서 갈립니다.”</p>
+  <ul>
+   <li>서울대학교 수리과학부 졸업</li>
+   <li>대치동 수학 전문학원 고등부 강사 9년</li>
+   <li>2021년 불광동 이도수학 개원</li>
+   <li>은평구 교육지원청 등록 교습소 제0000호</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="rsv" id="reserve"><div class="wrap">
+ <div>
+  <h2 class="h2">레벨테스트 예약</h2>
+  <p class="lead">50분 테스트 후 원장이 직접 결과를 설명드립니다. 비용은 없습니다.</p>
+  <div class="ways">
+   <a href="tel:0200000000"><svg class="i"><use href="#phone"/></svg><div><span>상담 전화 · 평일 오후 1시–10시</span><strong>02-000-0000</strong></div></a>
+   <a href="#reserve"><svg class="i"><use href="#chat"/></svg><div><span>카카오톡 상담</span><strong>이도수학 채널</strong></div></a>
+  </div>
+ </div>
+ <form id="form">
+  <div class="r2">
+   <label>학생 이름<input required placeholder="김이도"></label>
+   <label>학년<select><option>중1</option><option selected>중2</option><option>중3</option><option>고1</option><option>고2</option></select></label>
+  </div>
+  <label>학부모 연락처<input required type="tel" placeholder="010-0000-0000"></label>
+  <label>희망 요일</label>
+  <div class="days" role="group" aria-label="희망 요일">
+   <label><input type="checkbox"><span>월</span></label><label><input type="checkbox"><span>화</span></label><label><input type="checkbox" checked><span>수</span></label><label><input type="checkbox"><span>목</span></label><label><input type="checkbox"><span>금</span></label><label><input type="checkbox"><span>토</span></label>
+  </div>
+  <button class="btn o" type="submit" style="justify-content:center">예약 신청 <svg class="i"><use href="#arrow"/></svg></button>
+  <p class="done" id="done" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <b>이도수학</b>
+ 이도수학교습소 · 대표 이도윤 · 교습소 등록번호 제0000호 · 사업자등록번호 000-00-00000<br>서울특별시 은평구 불광로 000, 3층 · 02-000-0000
+ <p class="note">이 페이지는 웹사이트 제작 레퍼런스용 가상 업체입니다. 상호·성적·후기는 예시입니다.</p>
+</div></footer>
+
+<nav class="quick" aria-label="빠른 메뉴">
+ <a href="#reserve"><svg class="i"><use href="#pen"/></svg>레벨<br>테스트</a>
+ <a href="#time"><svg class="i"><use href="#cal"/></svg>시간표</a>
+ <a href="tel:0200000000"><svg class="i"><use href="#phone"/></svg>전화</a>
+ <a href="#reserve"><svg class="i"><use href="#chat"/></svg>카톡</a>
+ <a href="#"><svg class="i"><use href="#blog"/></svg>블로그</a>
+</nav>
+<div class="mbar">
+ <a href="#time"><svg class="i"><use href="#cal"/></svg>시간표</a>
+ <a href="tel:0200000000"><svg class="i"><use href="#phone"/></svg>전화</a>
+ <a href="#reserve"><svg class="i"><use href="#chat"/></svg>카톡</a>
+ <a class="o" href="#reserve"><svg class="i"><use href="#pen"/></svg>레벨테스트</a>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(t=>t.onclick=()=>tabs.forEach(x=>{x.setAttribute('aria-selected',x===t);document.getElementById(x.getAttribute('aria-controls')).hidden=x!==t}));
+const b=document.getElementById('burger'),mn=document.getElementById('mnav');
+b.onclick=()=>b.setAttribute('aria-expanded',mn.classList.toggle('open'));
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('done').textContent='레퍼런스 화면이라 실제로 전송되지 않습니다. 실제 사이트에서는 원장 휴대폰으로 예약 문자가 갑니다.'};
+</script>
+</body>
+</html>

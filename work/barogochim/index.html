@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바로고침 | 은평·서대문 동네 집수리</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--navy:#1c2a4a;--navy2:#2b3b60;--yel:#f4c430;--bg:#fff;--soft:#f5f6f8;--line:#e3e6eb;--ink:#1a1d23;--sub:#5b6270;--mute:#636a77}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+::selection{background:var(--yel)}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;border-radius:8px;font-size:16px;font-weight:700;border:0;cursor:pointer;font-family:inherit;transition:background-color .2s}
+.btn.y{background:var(--yel);color:var(--navy)}.btn.y:hover{background:#e8b71e}
+.btn.n{background:var(--navy);color:#fff}.btn.n:hover{background:#121d36}
+.btn.o{background:#fff;color:var(--navy);border:1px solid #c9ced8}.btn.o:hover{border-color:var(--navy)}
+
+.top{background:var(--navy);color:#cfd6e4;font-size:13px}
+.top .wrap{display:flex;gap:20px;height:36px;align-items:center}
+.top b{color:#fff;font-weight:600}
+.top .r{margin-left:auto}
+.hd{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;height:68px;gap:36px}
+.logo{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:800;color:var(--navy);letter-spacing:-.03em}
+.logo i{width:28px;height:28px;border-radius:6px;background:var(--yel);display:grid;place-items:center;font-style:normal}
+.logo i svg{width:16px;height:16px;stroke:var(--navy);stroke-width:2.2}
+.nav{display:flex;gap:28px;font-size:16px;font-weight:600;color:#39404d}
+.nav a:hover{color:var(--navy)}
+.hd .tel{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:20px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:8px;color:var(--navy)}
+.burger svg{width:24px;height:24px}
+
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:64px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);height:32px;padding:0 12px;border-radius:6px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:#2fa86b}
+.hero h1{font-size:52px;line-height:1.25;font-weight:800;letter-spacing:-.04em;margin-top:20px;color:var(--navy)}
+.hero h1 span{box-shadow:inset 0 -14px 0 var(--yel)}
+.hero p{font-size:18px;color:var(--sub);margin-top:16px}
+.hero .acts{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+.hero .ph{aspect-ratio:5/4;border-radius:12px;overflow:hidden}
+.chips{display:flex;gap:16px;margin-top:28px;font-size:14px;color:var(--sub);flex-wrap:wrap}
+.chips span{display:flex;align-items:center;gap:6px}
+
+section{padding:96px 0}
+.t{font-size:34px;font-weight:800;letter-spacing:-.035em;line-height:1.3;color:var(--navy)}
+.p{color:var(--sub);margin-top:10px;font-size:17px}
+
+/* price board */
+.board{margin-top:36px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.btabs{display:flex;background:var(--soft);border-bottom:1px solid var(--line);overflow-x:auto}
+.btabs button{flex:none;font:inherit;font-size:16px;font-weight:700;color:var(--mute);background:none;border:0;height:56px;padding:0 28px;cursor:pointer;border-bottom:3px solid transparent;transition:color .2s}
+.btabs button[aria-selected=true]{color:var(--navy);border-bottom-color:var(--navy);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td,th{padding:18px 24px;text-align:left;border-top:1px solid var(--line)}
+tr:first-child td{border-top:0}
+td:nth-child(2){color:var(--sub);font-size:15px}
+td:last-child{text-align:right;font-weight:800;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}
+td:last-child small{font-weight:500;color:var(--mute);font-size:13px}
+.board-note{padding:16px 24px;background:var(--soft);font-size:14px;color:var(--sub);border-top:1px solid var(--line)}
+[role=tabpanel][hidden]{display:none}
+
+/* how */
+.how{background:var(--navy);color:#fff}
+.how .t{color:#fff}.how .p{color:#b8c1d4}
+.how ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.how li{background:var(--navy2);border-radius:12px;padding:28px}
+.how li em{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--yel);color:var(--navy);font-weight:800}
+.how h3{font-size:20px;margin-top:16px}
+.how li p{color:#c3cbdb;margin-top:6px;font-size:15px}
+
+/* works */
+.works{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:36px}
+.works figure{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1}
+.works figure:first-child{aspect-ratio:auto;grid-row:span 1}
+.works figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.rev{border:1px solid var(--line);border-radius:12px;padding:24px}
+.rev b{color:var(--navy);font-size:15px}
+.rev p{margin-top:10px;font-size:15px;color:#353b46}
+.rev span{display:block;margin-top:14px;font-size:13px;color:var(--mute)}
+
+/* area + faq */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.area{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+.area span{height:36px;padding:0 14px;display:inline-flex;align-items:center;border-radius:6px;background:var(--soft);font-size:15px;font-weight:600;color:#39404d}
+.area span.on{background:var(--navy);color:#fff}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line);margin-top:24px}
+summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .2s}
+details[open] summary svg{transform:rotate(180deg)}
+details p{padding:0 0 18px;color:var(--sub);font-size:15px}
+
+/* quote form */
+.quote{background:var(--soft)}
+.quote .wrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.qform{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px;display:grid;gap:18px}
+label{display:grid;gap:8px;font-size:14px;font-weight:700;color:#39404d}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid #cfd4dc;border-radius:8px;padding:0 14px;height:50px;background:#fff;color:var(--ink)}
+textarea{height:96px;padding:12px 14px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--navy);box-shadow:0 0 0 3px rgba(28,42,74,.12)}
+.drop{border:1.5px dashed #b9c0cc;border-radius:10px;padding:22px;text-align:center;color:var(--sub);font-size:15px;font-weight:500;cursor:pointer;display:grid;justify-items:center;gap:6px;transition:border-color .2s,background-color .2s}
+.drop:hover{border-color:var(--navy);background:#fafbfc}
+.drop input{display:none}
+.drop svg{width:26px;height:26px;color:var(--navy)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.done{font-size:14px;color:var(--sub);min-height:20px}
+.side-direct{margin-top:28px;display:grid;gap:10px}
+.side-direct a{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.side-direct strong{display:block;font-size:19px;color:var(--navy);font-variant-numeric:tabular-nums}
+.side-direct span{font-size:13px;color:var(--mute)}
+.side-direct .ic{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--navy)}
+
+footer{background:#121a2e;color:#8892a6;font-size:13px;line-height:1.9;padding:44px 0 110px}
+footer b{color:#e1e5ee;font-size:16px;display:block;margin-bottom:8px}
+footer .note{margin-top:14px;color:#8a93a6}
+.mbar{display:none}.mnav{display:none}
+
+@media (max-width:900px){
+ .top .r,.top .hide{display:none}
+ .nav,.hd .tel{display:none}
+ .burger{display:block}
+ .hd .wrap{height:60px}
+ .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:32px;padding-bottom:40px}
+ .hero h1{font-size:34px}
+ .hero p{font-size:16px}
+ .hero .ph{order:-1;aspect-ratio:16/10}
+ .hero .acts{flex-direction:column;align-items:stretch}.hero .acts .btn{justify-content:center}
+ section{padding:64px 0}
+ .t{font-size:26px}
+ td,th{padding:14px 16px}
+ td:nth-child(2){display:none}
+ .btabs button{padding:0 18px;height:50px;font-size:15px}
+ .how ol,.revs{grid-template-columns:1fr}
+ .works{grid-template-columns:1fr 1fr}
+ .works figure:first-child{grid-column:span 2;aspect-ratio:16/10}
+ .two,.quote .wrap{grid-template-columns:1fr;gap:40px}
+ .qform{padding:20px}
+ .r2{grid-template-columns:1fr}
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;font-size:13px;font-weight:700}
+ .mbar a+a{border-left:1px solid var(--navy2)}
+ .mbar a.y{background:var(--yel);color:var(--navy)}
+ .mnav{position:fixed;top:96px;left:0;right:0;z-index:19;background:#fff;padding:4px 24px 20px;border-bottom:1px solid var(--line)}
+ .mnav.open{display:grid}
+ .mnav a{padding:14px 0;font-weight:700;border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+ <symbol id="cam" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+ <symbol id="wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+</svg>
+
+<div class="top"><div class="wrap">
+ <span>평일 <b>08:00–19:00</b></span><span class="hide">토요일 <b>09:00–15:00</b></span><span class="hide">일요일·공휴일 휴무</span>
+ <span class="r">사업자 000-00-00000 · 수리 후 6개월 무상 보증</span>
+</div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#"><i><svg class="i"><use href="#wrench"/></svg></i>바로고침</a>
+ <nav class="nav" aria-label="주 메뉴"><a href="#price">수리 가격</a><a href="#how">진행 방법</a><a href="#works">작업 사진</a><a href="#faq">자주 묻는 질문</a></nav>
+ <a class="tel" href="tel:01000000000"><svg class="i"><use href="#phone"/></svg>010-0000-0000</a>
+ <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#price">수리 가격</a><a href="#how">진행 방법</a><a href="#works">작업 사진</a><a href="#faq">자주 묻는 질문</a><a href="#quote">사진으로 견적 받기</a></nav>
+
+<main>
+<section class="hero" style="padding:0"><div class="wrap">
+ <div>
+  <span class="badge"><span class="dot"></span>오늘 오후 방문 가능</span>
+  <h1>수전·도어락·실리콘<br><span>당일 출장 수리</span></h1>
+  <p>은평·서대문 동네 집수리 바로고침. 사진 한 장 보내 주시면 10분 안에 가격부터 알려 드립니다.</p>
+  <div class="acts">
+   <a class="btn y" href="#quote"><svg class="i"><use href="#cam"/></svg>사진으로 견적 받기</a>
+   <a class="btn o" href="tel:01000000000"><svg class="i"><use href="#phone"/></svg>바로 전화</a>
+  </div>
+  <div class="chips"><span><svg class="i"><use href="#clock"/></svg>평균 도착 2시간</span><span><svg class="i"><use href="#shield"/></svg>6개월 무상 보증</span><span><svg class="i"><use href="#pin"/></svg>출장비 0원 (은평·서대문)</span></div>
+ </div>
+ <div class="ph"><img src="../../img/baro-hero.jpg" alt="주방 수전을 교체하는 손"></div>
+</div></section>
+
+<section id="price"><div class="wrap">
+ <h2 class="t">주요 수리 정찰제 가격표</h2>
+ <p class="p">부품비 포함 가격입니다. 현장에서 달라지면 작업 전에 먼저 말씀드립니다.</p>
+ <div class="board">
+  <div class="btabs" role="tablist">
+   <button role="tab" aria-selected="true" aria-controls="p1">욕실</button>
+   <button role="tab" aria-selected="false" aria-controls="p2">주방</button>
+   <button role="tab" aria-selected="false" aria-controls="p3">문·도어락</button>
+   <button role="tab" aria-selected="false" aria-controls="p4">전기·조명</button>
+  </div>
+  <div role="tabpanel" id="p1"><table>
+   <tr><td>세면대 수전 교체</td><td>기본형 수전 포함, 기존 수전 수거</td><td>65,000원</td></tr>
+   <tr><td>욕실 실리콘 재시공</td><td>욕조 또는 샤워부스 1곳, 곰팡이 제거 포함</td><td>80,000원</td></tr>
+   <tr><td>변기 부속 교체</td><td>물 안 멈춤, 레버 고장</td><td>45,000원</td></tr>
+   <tr><td>배수구 막힘</td><td>세면대·욕조·바닥 배수구</td><td>50,000원<small> ~</small></td></tr>
+   <tr><td>욕실 환풍기 교체</td><td>일반형 환풍기 포함</td><td>70,000원</td></tr>
+  </table></div>
+  <div role="tabpanel" id="p2" hidden><table>
+   <tr><td>싱크대 수전 교체</td><td>원홀 기본형 포함</td><td>75,000원</td></tr>
+   <tr><td>싱크대 배수 누수</td><td>배수관·트랩 교체</td><td>55,000원</td></tr>
+   <tr><td>주방 상판 실리콘</td><td>싱크볼 둘레·벽면</td><td>50,000원</td></tr>
+   <tr><td>후드 교체</td><td>후드 본체 별도, 설치비</td><td>60,000원</td></tr>
+  </table></div>
+  <div role="tabpanel" id="p3" hidden><table>
+   <tr><td>디지털 도어락 교체</td><td>주키 겸용 기본형 포함</td><td>150,000원<small> ~</small></td></tr>
+   <tr><td>방문 손잡이 교체</td><td>일반형 1개</td><td>35,000원</td></tr>
+   <tr><td>문 처짐·닫힘 불량</td><td>경첩 조정·교체</td><td>40,000원</td></tr>
+   <tr><td>방충망 교체</td><td>창 1짝 기준</td><td>45,000원</td></tr>
+  </table></div>
+  <div role="tabpanel" id="p4" hidden><table>
+   <tr><td>LED 거실등 교체</td><td>50W 기본형 포함</td><td>85,000원</td></tr>
+   <tr><td>콘센트·스위치 교체</td><td>1개 기준, 추가 1개당 1만 원</td><td>30,000원</td></tr>
+   <tr><td>누전 차단기 점검</td><td>원인 확인 후 수리비 별도 안내</td><td>40,000원</td></tr>
+  </table></div>
+  <div class="board-note">은평구·서대문구는 출장비가 없습니다. 마포구·고양 덕양구는 출장비 1만 원이 붙습니다.</div>
+ </div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+ <h2 class="t">사진 한 장으로 10분 만에 견적</h2>
+ <p class="p">전화로 증상을 설명하기 어려우실 때 더 빠릅니다</p>
+ <ol>
+  <li><em>1</em><h3>고장 난 곳 사진 보내기</h3><p>아래 견적 칸이나 문자로 사진과 동네를 보내 주세요.</p></li>
+  <li><em>2</em><h3>10분 내 견적 안내</h3><p>부품비를 포함한 금액과 방문 가능한 시간을 알려 드립니다.</p></li>
+  <li><em>3</em><h3>방문 수리, 끝나고 결제</h3><p>수리가 끝난 걸 확인하신 다음 카드나 계좌이체로 결제합니다.</p></li>
+ </ol>
+</div></section>
+
+<section id="works"><div class="wrap">
+ <h2 class="t">이번 달 수리 사례</h2>
+ <p class="p">작업 전후 사진은 고객님 동의를 받고 올립니다</p>
+ <div class="works">
+  <figure><img src="../../img/baro-saw.jpg" alt="현관 몰딩을 재단하는 작업자" loading="lazy"><figcaption>녹번동 빌라 · 현관 몰딩 교체</figcaption></figure>
+  <figure><img src="../../img/baro-bath.jpg" alt="실리콘을 새로 쏜 욕실" loading="lazy"><figcaption>홍은동 · 욕실 실리콘</figcaption></figure>
+  <figure><img src="../../img/baro-sink.jpg" alt="세면대 배수구를 점검하는 손" loading="lazy"><figcaption>대조동 · 배수구 막힘</figcaption></figure>
+ </div>
+ <div class="revs">
+  <div class="rev"><b>세면대 수전 교체</b><p>사진 보내고 10분 만에 가격이 왔어요. 퇴근 시간 맞춰 와 주셔서 휴가 안 쓰고 해결했습니다.</p><span>불광동 · 2026.12</span></div>
+  <div class="rev"><b>도어락 교체</b><p>비밀번호가 안 먹어서 문 앞에서 기다렸는데 1시간 반 만에 오셨어요. 설명도 차분하게 해 주셨습니다.</p><span>응암동 · 2026.11</span></div>
+  <div class="rev"><b>욕실 실리콘</b><p>가격표에 있는 금액 그대로였어요. 곰팡이 핀 줄눈까지 정리해 주셔서 새 욕실 같습니다.</p><span>연희동 · 2026.11</span></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0" id="faq"><div class="wrap two">
+ <div>
+  <h2 class="t">출장 가는 동네</h2>
+  <p class="p">진한 곳은 출장비가 없습니다</p>
+  <div class="area"><span class="on">은평구 전체</span><span class="on">서대문구 전체</span><span>마포구</span><span>종로구 부암·평창</span><span>고양시 덕양구</span></div>
+ </div>
+ <div>
+  <h2 class="t">자주 묻는 질문</h2>
+  <details><summary>부품을 따로 사 두면 공임만 받나요?<svg class="i"><use href="#down"/></svg></summary><p>네. 가지고 계신 부품으로 설치하면 가격표에서 부품비를 빼고 받습니다. 규격이 맞는지는 사진으로 먼저 확인해 드립니다.</p></details>
+  <details><summary>저녁이나 주말에도 오시나요?<svg class="i"><use href="#down"/></svg></summary><p>평일은 저녁 7시, 토요일은 오후 3시까지 방문합니다. 물이 새는 급한 경우는 시간 외에도 전화 주세요.</p></details>
+  <details><summary>수리 후 또 고장 나면요?<svg class="i"><use href="#down"/></svg></summary><p>같은 부위는 6개월 동안 무상으로 다시 고칩니다. 영수증 문자를 보관해 주세요.</p></details>
+  <details><summary>카드 결제 되나요?<svg class="i"><use href="#down"/></svg></summary><p>카드, 계좌이체, 현금영수증 모두 됩니다.</p></details>
+ </div>
+</div></section>
+
+<section class="quote" id="quote"><div class="wrap">
+ <div>
+  <h2 class="t">사진으로 견적 받기</h2>
+  <p class="p">사진과 연락처만 있으면 됩니다. 나머지는 문자로 여쭤볼게요.</p>
+  <div class="side-direct">
+   <a href="tel:01000000000"><span class="ic"><svg class="i"><use href="#phone"/></svg></span><div><span>급하시면 바로 전화</span><strong>010-0000-0000</strong></div></a>
+   <a href="#quote"><span class="ic"><svg class="i"><use href="#chat"/></svg></span><div><span>카카오톡으로 사진 보내기</span><strong>바로고침 채널</strong></div></a>
+  </div>
+ </div>
+ <form class="qform" id="form">
+  <label class="drop"><input type="file" accept="image/*" multiple id="file"><svg class="i"><use href="#cam"/></svg><span id="fname">고장 난 곳 사진 올리기</span><small style="color:var(--mute);font-weight:400">최대 5장</small></label>
+  <div class="r2">
+   <label>연락처<input required type="tel" placeholder="010-0000-0000" autocomplete="tel"></label>
+   <label>동네<input required placeholder="예: 불광동"></label>
+  </div>
+  <label>어디가 고장 났나요<select><option>욕실</option><option>주방</option><option>문·도어락</option><option>전기·조명</option><option>기타</option></select></label>
+  <label>증상 (선택)<textarea placeholder="예: 세면대 수전 아래에서 물이 똑똑 떨어져요"></textarea></label>
+  <button class="btn n" type="submit">10분 안에 견적 받기</button>
+  <p class="done" id="done" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <b>바로고침</b>
+ 상호 바로고침 · 대표 박바로 · 사업자등록번호 000-00-00000<br>서울특별시 은평구 통일로 000 · 010-0000-0000
+ <p class="note">이 페이지는 웹사이트 제작 레퍼런스용 가상 업체입니다. 상호·가격·후기는 예시입니다.</p>
+</div></footer>
+
+<div class="mbar">
+ <a href="tel:01000000000"><svg class="i"><use href="#phone"/></svg>전화</a>
+ <a href="#price"><svg class="i"><use href="#wrench"/></svg>가격표</a>
+ <a class="y" href="#quote"><svg class="i"><use href="#cam"/></svg>사진 견적</a>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>{x.setAttribute('aria-selected',x===t);document.getElementById(x.getAttribute('aria-controls')).hidden=x!==t})});
+const b=document.getElementById('burger'),mn=document.getElementById('mnav');
+b.onclick=()=>b.setAttribute('aria-expanded',mn.classList.toggle('open'));
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+document.getElementById('file').onchange=e=>{const n=e.target.files.length;document.getElementById('fname').textContent=n?`사진 ${n}장 선택됨`:'고장 난 곳 사진 올리기'};
+document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('done').textContent='레퍼런스 화면이라 실제로 전송되지는 않습니다. 실제 사이트에서는 사장님 휴대폰으로 사진과 연락처가 문자로 갑니다.'};
+</script>
+</body>
+</html>

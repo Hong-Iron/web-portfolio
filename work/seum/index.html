@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세움테크 | 시제품·소량 CNC 가공 · 안산 반월</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--ink:#1b1f24;--sub:#575e68;--mute:#636972;--line:#e2e4e8;--soft:#f4f4f2;--acc:#c4441a;--acc2:#a93a16;--dark:#22262c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all;background:#fff}
+::selection{background:#fbd5c4}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:4px;font-size:16px;font-weight:700;font-family:inherit;border:0;cursor:pointer;transition:background-color .2s,border-color .2s}
+.btn.a{background:var(--acc);color:#fff}.btn.a:hover{background:var(--acc2)}
+.btn.o{border:1px solid #c5c8ce;color:var(--ink);background:#fff}.btn.o:hover{border-color:var(--ink)}
+
+.hd{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:20}
+.hd .wrap{display:flex;align-items:center;height:72px;gap:44px}
+.logo{font-size:22px;font-weight:800;letter-spacing:-.04em}
+.logo span{color:var(--acc)}
+.nav{display:flex;gap:32px;font-weight:600;color:#3a3f47}
+.nav a:hover{color:var(--ink)}
+.hd .r{margin-left:auto;display:flex;align-items:center;gap:20px}
+.hd .tel{font-weight:700;font-variant-numeric:tabular-nums;display:flex;gap:6px;align-items:center}
+.hd .btn{height:42px;padding:0 18px;font-size:15px}
+.burger{display:none;margin-left:auto;background:none;border:0;padding:8px}
+.burger svg{width:24px;height:24px}
+
+.hero .wrap{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+.hero h1{font-size:56px;line-height:1.22;font-weight:800;letter-spacing:-.045em}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{font-size:18px;color:var(--sub);margin-top:20px}
+.hero .acts{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+.hero .ph{aspect-ratio:6/5;border-radius:4px;overflow:hidden;position:relative}
+.tag{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:4px;padding:12px 16px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.tag b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.tag span{color:var(--sub)}
+
+.ind{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+.ind .wrap{display:flex;align-items:center;gap:40px;height:76px;font-size:15px;color:var(--sub);overflow-x:auto;white-space:nowrap}
+.ind b{color:var(--ink);font-weight:700}
+
+section{padding:112px 0}
+.h2{font-size:38px;font-weight:800;letter-spacing:-.04em;line-height:1.3}
+.lead{font-size:17px;color:var(--sub);margin-top:12px}
+
+/* lead time */
+.lt{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
+.lt div{padding:28px 28px 32px 0}
+.lt div+div{padding-left:28px;border-left:1px solid var(--line)}
+.lt h3{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.lt .d{font-size:44px;font-weight:800;letter-spacing:-.03em;color:var(--acc);margin-top:14px;line-height:1;font-variant-numeric:tabular-nums}
+.lt .d small{font-size:18px;color:var(--ink);margin-left:4px}
+.lt p{color:var(--sub);font-size:15px;margin-top:14px}
+.lt ul{list-style:none;margin-top:16px;font-size:14px;color:#3a3f47;display:grid;gap:4px}
+.lt li:before{content:"";display:inline-block;width:4px;height:4px;background:var(--acc);margin:0 8px 3px 0}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:44px}
+.gal figure{aspect-ratio:4/3;overflow:hidden;border-radius:4px}
+.gal figcaption{font-size:14px;color:var(--sub);margin-top:10px}
+.gal .it{display:block}
+
+/* ceo */
+.ceo{background:var(--dark);color:#fff}
+.ceo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.ceo .ph{aspect-ratio:4/5;border-radius:4px;overflow:hidden}
+.ceo q{display:block;font-size:30px;line-height:1.5;font-weight:700;letter-spacing:-.03em;quotes:"“" "”"}
+.ceo p{color:#b6bbc3;margin-top:24px;font-size:17px}
+.ceo cite{display:block;font-style:normal;margin-top:28px;font-size:15px;color:#d5d8dd}
+
+/* steps */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.steps li{background:var(--soft);border-radius:4px;padding:24px}
+.steps .day{font-size:13px;font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+.steps h3{font-size:18px;font-weight:800;margin-top:6px}
+.steps p{font-size:15px;color:var(--sub);margin-top:6px}
+
+/* faq + form */
+.ff .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:2px solid var(--ink);margin-top:28px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .2s;color:var(--mute)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{color:var(--sub);padding-bottom:20px}
+form{border:1px solid var(--line);border-radius:4px;padding:36px;display:grid;gap:18px;background:#fff}
+form h3{font-size:24px;font-weight:800;letter-spacing:-.03em}
+form .sub{color:var(--sub);font-size:15px;margin-top:-10px}
+label{display:grid;gap:8px;font-size:14px;font-weight:700;color:#3a3f47}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;height:50px;padding:0 14px;border:1px solid #cfd2d8;border-radius:4px;background:#fff;color:var(--ink)}
+textarea{height:100px;padding:12px 14px;resize:vertical}
+input[type=file]{height:auto;padding:12px 14px;font-size:14px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(27,31,36,.08)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.done{font-size:14px;color:var(--sub);min-height:20px}
+
+footer{border-top:1px solid var(--line);background:var(--soft);font-size:13px;color:var(--sub);padding:44px 0 56px;line-height:1.9}
+footer .logo{display:block;margin-bottom:10px;font-size:18px}
+footer .note{color:var(--mute);margin-top:12px}
+.mbar,.mnav{display:none}
+
+@media (max-width:960px){
+ .wrap{padding:0 20px}
+ .nav,.hd .r{display:none}
+ .burger{display:block}
+ .hd .wrap{height:60px}
+ .hero .wrap{grid-template-columns:1fr;gap:32px;padding-top:36px;padding-bottom:48px}
+ .hero h1{font-size:36px}
+ .hero p{font-size:16px}
+ .hero .acts{flex-direction:column;align-items:stretch}.hero .acts .btn{justify-content:center}
+ .ind .wrap{gap:24px;height:60px;font-size:14px}
+ section{padding:72px 0}
+ .h2{font-size:28px}
+ .lt{grid-template-columns:1fr}
+ .lt div,.lt div+div{padding:24px 0;border-left:0}
+ .lt div+div{border-top:1px solid var(--line)}
+ .lt .d{font-size:36px}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal .it:first-child{grid-column:span 2}
+ .ceo .wrap,.ff .wrap{grid-template-columns:1fr;gap:40px}
+ .ceo .ph{aspect-ratio:4/3}
+ .ceo q{font-size:22px}
+ .steps{grid-template-columns:1fr 1fr}
+ form{padding:22px}
+ .r2{grid-template-columns:1fr}
+ footer{padding-bottom:110px}
+ .mbar{display:grid;grid-template-columns:1fr 1.6fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+ .mbar a{height:50px;border-radius:4px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:15px;border:1px solid #cfd2d8}
+ .mbar a.a{background:var(--acc);color:#fff;border-color:var(--acc)}
+ .mnav{position:fixed;top:60px;left:0;right:0;z-index:19;background:#fff;padding:0 20px 20px;border-bottom:1px solid var(--line)}
+ .mnav.open{display:grid}
+ .mnav a{padding:15px 0;font-weight:700;border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+ <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#">세움테크<span>.</span></a>
+ <nav class="nav" aria-label="주 메뉴"><a href="#service">가공 서비스</a><a href="#cases">제작 사례</a><a href="#about">회사 소개</a><a href="#faq">자주 묻는 질문</a></nav>
+ <div class="r">
+  <a class="tel" href="tel:0310000000"><svg class="i"><use href="#phone"/></svg>031-000-0000</a>
+  <a class="btn a" href="#quote">도면 견적</a>
+ </div>
+ <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#service">가공 서비스</a><a href="#cases">제작 사례</a><a href="#about">회사 소개</a><a href="#faq">자주 묻는 질문</a></nav>
+
+<main>
+<section class="hero" style="padding:0"><div class="wrap">
+ <div>
+  <h1>시제품 한 개도,<br>도면 받고 <em>5일</em> 안에</h1>
+  <p>알루미늄·스테인리스 소량 다품종 CNC 가공. 스타트업 시제품부터 장비 개조 부품까지 안산 반월공단 세움테크가 가공합니다.</p>
+  <div class="acts">
+   <a class="btn a" href="#quote"><svg class="i"><use href="#file"/></svg>도면으로 견적 받기</a>
+   <a class="btn o" href="#cases">제작 사례 보기</a>
+  </div>
+ </div>
+ <div class="ph">
+  <img src="../../img/su-hero.jpg" alt="알루미늄 판재를 가공하는 머시닝센터 내부">
+  <div class="tag"><b>최소 주문 1개</b><span>수량 제한 없이 견적합니다</span></div>
+ </div>
+</div></section>
+
+<div class="ind"><div class="wrap">
+ <b>납품 분야</b><span>반도체 장비</span><span>2차전지 설비</span><span>의료기기</span><span>협동 로봇</span><span>대학·연구소 실험 장비</span>
+</div></div>
+
+<section id="service"><div class="wrap">
+ <h2 class="h2">맡기시는 일과 걸리는 시간</h2>
+ <p class="lead">도면 확정일 기준 출고까지입니다. 후처리가 있으면 2–3일 더 걸립니다.</p>
+ <div class="lt">
+  <div><h3>시제품 가공</h3><p class="d">5<small>일</small></p><p>1–10개, 형상 검증용 부품</p><ul><li>3D 파일만 있어도 가능</li><li>가공성 검토 의견 제공</li></ul></div>
+  <div><h3>소량 양산</h3><p class="d">10<small>일</small></p><p>10–500개, 반복 생산 부품</p><ul><li>측정 성적서 기본 제공</li><li>재주문 시 단가 고정</li></ul></div>
+  <div><h3>장비 개조·수리 부품</h3><p class="d">3<small>일</small></p><p>단종 부품, 파손 부품 복제</p><ul><li>실물만 있어도 역설계</li><li>긴급 건 주말 가공</li></ul></div>
+ </div>
+</div></section>
+
+<section id="cases" style="padding-top:0"><div class="wrap">
+ <h2 class="h2">최근 제작 사례</h2>
+ <p class="lead">고객사 동의를 받은 부품만 올립니다</p>
+ <div class="gal">
+  <div class="it"><figure><img src="../../img/su-block.jpg" alt="포켓 가공된 알루미늄 매니폴드 블록" loading="lazy"></figure><p class="fc" style="font-size:14px;color:var(--sub);margin-top:10px">유압 매니폴드 블록 · AL6061 · 20개 · 9일</p></div>
+  <div class="it"><figure><img src="../../img/su-rings.jpg" alt="가지런히 놓인 스테인리스 링 부품" loading="lazy"></figure><p class="fc" style="font-size:14px;color:var(--sub);margin-top:10px">베어링 스페이서 · SUS304 · 300개 · 10일</p></div>
+  <div class="it"><figure><img src="../../img/su-shop.jpg" alt="작업대와 공구가 놓인 가공 작업장" loading="lazy"></figure><p class="fc" style="font-size:14px;color:var(--sub);margin-top:10px">실험용 지그 · AL7075 · 2개 · 4일</p></div>
+ </div>
+</div></section>
+
+<section class="ceo" id="about"><div class="wrap">
+ <div class="ph"><img src="../../img/su-worker.jpg" alt="가공 부품을 손에 들고 확인하는 작업자" loading="lazy"></div>
+ <div>
+  <q>큰 공장은 수량이 적다고 받지 않는 일, 저희는 그 일을 하려고 문을 열었습니다.</q>
+  <p>대기업 장비 협력사에서 15년 동안 가공 반장으로 일하다 2019년에 세움테크를 세웠습니다. 지금은 가공 기술자 6명과 함께 머시닝센터 7대를 돌립니다.</p>
+  <cite>세움테크 대표 정세움</cite>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2 class="h2">견적부터 출고까지</h2>
+ <ol class="steps">
+  <li><span class="day">당일</span><h3>도면 접수</h3><p>PDF, STEP, DWG 무엇이든 보내 주세요.</p></li>
+  <li><span class="day">1일 안</span><h3>견적·가공 검토</h3><p>단가와 함께 바꾸면 싸지는 부분을 알려 드립니다.</p></li>
+  <li><span class="day">3–8일</span><h3>가공·측정</h3><p>주요 치수는 출고 전에 모두 잽니다.</p></li>
+  <li><span class="day">출고일</span><h3>택배·직접 납품</h3><p>수도권은 저희 차로 직접 가져다 드립니다.</p></li>
+ </ol>
+</div></section>
+
+<section class="ff" id="faq" style="padding-top:0"><div class="wrap">
+ <div>
+  <h2 class="h2">자주 묻는 질문</h2>
+  <details><summary>도면이 없고 손그림만 있어요<svg class="i"><use href="#plus"/></svg></summary><p>치수가 적힌 손그림이나 실물 부품이면 저희가 도면을 그려 드립니다. 모델링 비용은 부품 하나에 3만 원부터입니다.</p></details>
+  <details><summary>아노다이징이나 열처리도 되나요?<svg class="i"><use href="#plus"/></svg></summary><p>반월공단 안의 협력 업체에 맡겨 함께 납품합니다. 견적서에 후처리 비용을 따로 적어 드립니다.</p></details>
+  <details><summary>세금계산서 발행되나요?<svg class="i"><use href="#plus"/></svg></summary><p>네. 법인·개인사업자 모두 발행하며 대학·연구소는 카드 결제도 됩니다.</p></details>
+  <details><summary>NDA를 먼저 써야 하는데요<svg class="i"><use href="#plus"/></svg></summary><p>보내 주시는 양식으로 도면 받기 전에 서명합니다.</p></details>
+ </div>
+ <form id="quote">
+  <h3>도면으로 견적 받기</h3>
+  <p class="sub">영업일 하루 안에 이메일과 문자로 회신합니다</p>
+  <div class="r2">
+   <label>회사·기관명<input required placeholder="○○로보틱스"></label>
+   <label>담당자 연락처<input required type="tel" placeholder="010-0000-0000"></label>
+  </div>
+  <div class="r2">
+   <label>소재<select><option>알루미늄</option><option>스테인리스</option><option>잘 모르겠어요</option></select></label>
+   <label>수량<input placeholder="예: 5개"></label>
+  </div>
+  <label>도면 첨부<input type="file" accept=".pdf,.dwg,.dxf,.step,.stp,.igs,image/*"></label>
+  <label>희망 납기·요청 사항<textarea placeholder="예: 12월 30일까지, 표면 거칠기 Ra 1.6"></textarea></label>
+  <button class="btn a" type="submit">견적 요청 <svg class="i"><use href="#arrow"/></svg></button>
+  <p class="done" id="done" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span class="logo">세움테크<span style="color:var(--acc)">.</span></span>
+ 세움테크 · 대표 정세움 · 사업자등록번호 000-00-00000<br>경기도 안산시 단원구 산단로 000 (반월공단) · TEL 031-000-0000 · quote@seum.example
+ <p class="note">이 페이지는 웹사이트 제작 레퍼런스용 가상 업체입니다. 상호·사례·수치는 예시입니다.</p>
+</div></footer>
+
+<div class="mbar">
+ <a href="tel:0310000000"><svg class="i"><use href="#phone"/></svg>전화</a>
+ <a class="a" href="#quote"><svg class="i"><use href="#file"/></svg>도면으로 견적 받기</a>
+</div>
+<script>
+const b=document.getElementById('burger'),mn=document.getElementById('mnav');
+b.onclick=()=>b.setAttribute('aria-expanded',mn.classList.toggle('open'));
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+document.getElementById('quote').onsubmit=e=>{e.preventDefault();document.getElementById('done').textContent='레퍼런스 화면이라 실제로 전송되지 않습니다. 실제 사이트에서는 대표 메일과 휴대폰으로 동시에 접수됩니다.'};
+</script>
+</body>
+</html>

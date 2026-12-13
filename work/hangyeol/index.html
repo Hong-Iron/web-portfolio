@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한결정밀 | CNC 정밀가공 · 시흥 시화공단</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--deep:#0d1522;--navy:#14213a;--blue:#1f5fbf;--blue2:#174a96;--bg:#fff;--soft:#f3f5f8;--line:#dfe3ea;--ink:#141a24;--sub:#566070;--mute:#5f697b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+::selection{background:#c9daf5}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:2px;font-size:15px;font-weight:600;font-family:inherit;border:0;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.btn.b{background:var(--blue);color:#fff}.btn.b:hover{background:var(--blue2)}
+.btn.w{border:1px solid rgba(255,255,255,.5);color:#fff}.btn.w:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.k{border:1px solid var(--ink);color:var(--ink)}.btn.k:hover{background:var(--ink);color:#fff}
+
+.hd{position:absolute;inset:0 0 auto;z-index:20;color:#fff;border-bottom:1px solid rgba(255,255,255,.14)}
+.hd .wrap{display:flex;align-items:center;height:84px;gap:48px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo .mk{width:30px;height:30px;border:2px solid currentColor;display:grid;place-items:center;font-size:13px;font-weight:800}
+.logo small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;opacity:.65;line-height:1}
+.nav{display:flex;gap:40px;font-size:16px;font-weight:600;margin-left:auto}
+.nav a{opacity:.88}.nav a:hover{opacity:1}
+.lang{display:flex;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.35)}
+.lang a{padding:4px 10px}.lang a.on{background:#fff;color:var(--deep)}
+.burger{display:none;margin-left:auto;background:none;border:0;color:#fff;padding:8px}
+.burger svg{width:24px;height:24px}
+
+.hero{position:relative;height:100svh;min-height:640px;max-height:980px;background:var(--deep);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;opacity:.78}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,13,22,.88) 0,rgba(8,13,22,.55) 45%,rgba(8,13,22,.1) 100%)}
+.hero .c{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:center;padding-top:40px}
+.hero h1{font-size:76px;line-height:1.18;font-weight:800;letter-spacing:-.045em}
+.hero .en{font-size:19px;opacity:.75;margin-top:20px;letter-spacing:.01em}
+.hero .acts{display:flex;gap:12px;margin-top:44px}
+.hero .spec{position:absolute;z-index:1;left:0;right:0;bottom:0;border-top:1px solid rgba(255,255,255,.14)}
+.hero .spec .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.hero .spec div{padding:26px 0}
+.hero .spec div+div{padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.hero .spec b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.2}
+.hero .spec span{font-size:14px;opacity:.65}
+
+section{padding:120px 0}
+.h2{font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.3}
+.lead{font-size:18px;color:var(--sub);margin-top:14px;max-width:640px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about .ph{aspect-ratio:4/3}
+.about p+p{margin-top:16px}
+.about .body{color:#353d4a;font-size:17px;margin-top:28px}
+.sign{margin-top:32px;font-size:15px;color:var(--sub)}
+.sign b{color:var(--ink);font-size:18px;margin-left:8px}
+
+/* products */
+.prod{background:var(--soft)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+.pc{background:#fff;display:flex;flex-direction:column}
+.pc .ph{aspect-ratio:1;overflow:hidden}
+.pc .ph img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .ph img{transform:scale(1.04)}
+.pc .tx{padding:22px 22px 26px}
+.pc h3{font-size:19px;font-weight:700;letter-spacing:-.02em}
+.pc dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:12px;font-size:14px}
+.pc dt{color:var(--mute)}.pc dd{color:#353d4a;font-variant-numeric:tabular-nums}
+
+/* equipment */
+.eq table{width:100%;border-collapse:collapse;font-size:15px}
+.eq th{font-size:13px;font-weight:600;color:var(--mute);text-align:left;padding:14px 16px;border-bottom:2px solid var(--ink)}
+.eq td{padding:18px 16px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.eq td:first-child{font-weight:700}
+.eq td.n{text-align:right;font-weight:700}
+.eq th.n{text-align:right}
+.eq tr:hover td{background:#fafbfc}
+.eqwrap{display:grid;grid-template-columns:7fr 4fr;gap:48px;align-items:start}
+.eqwrap .ph{aspect-ratio:3/4}
+
+/* quality */
+.q{background:var(--deep);color:#fff}
+.q .wrap{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:center}
+.q .lead{color:#a9b4c6}
+.q .ph{aspect-ratio:4/3}
+.cert{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#273246;margin-top:40px;border:1px solid #273246}
+.cert div{background:var(--deep);padding:22px}
+.cert b{display:block;font-size:17px}
+.cert span{font-size:14px;color:#8d99ad}
+
+/* notice + download */
+.nd .wrap{display:grid;grid-template-columns:3fr 2fr;gap:48px}
+.notice li{list-style:none;display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:16px}
+.notice li:first-child{border-top:2px solid var(--ink)}
+.notice time{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums;flex:none}
+.dl{background:var(--soft);padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.dl h3{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.dl p{color:var(--sub);font-size:15px;margin-top:8px}
+.dl .btn{align-self:flex-start}
+.subt{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:16px}
+
+/* contact */
+.ct{background:var(--soft)}
+.ct .wrap{display:grid;grid-template-columns:4fr 7fr;gap:72px}
+.info{margin-top:32px;display:grid;gap:18px;font-size:15px}
+.info div{display:grid;grid-template-columns:80px 1fr;gap:12px}
+.info dt{color:var(--mute)}.info dd{font-weight:600;font-variant-numeric:tabular-nums}
+form{background:#fff;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px 18px;border:1px solid var(--line)}
+form .full{grid-column:span 2}
+label{display:grid;gap:8px;font-size:14px;font-weight:600;color:#353d4a}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;height:50px;padding:0 14px;border:1px solid #cdd3dc;border-radius:2px;background:#fff;color:var(--ink)}
+textarea{height:110px;padding:12px 14px;resize:vertical}
+input[type=file]{padding:12px 14px;height:auto;font-size:14px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 3px rgba(31,95,191,.14)}
+form .btn{justify-self:start}
+.done{font-size:14px;color:var(--sub);align-self:center}
+.map{margin-top:28px;aspect-ratio:16/9;background:#e6eaf0;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map a{position:absolute;right:12px;bottom:12px;background:#fff;font-size:13px;font-weight:600;padding:8px 12px;border:1px solid var(--line)}
+
+footer{background:#0a0f18;color:#7f8a9c;font-size:13px;padding:48px 0 56px;line-height:1.9}
+footer .logo{color:#e3e7ee;margin-bottom:16px}
+footer .note{margin-top:14px;color:#8792a5}
+.mbar,.mnav{display:none}
+
+@media (max-width:960px){
+ .wrap{padding:0 20px}
+ .nav,.lang{display:none}
+ .burger{display:block}
+ .hd .wrap{height:64px}
+ .hero{height:auto;min-height:0;max-height:none}
+ .hero .c{height:auto;padding:140px 20px 48px}
+ .hero h1{font-size:40px}
+ .hero .en{font-size:15px}
+ .hero .acts{flex-direction:column;align-items:stretch;margin-top:32px}
+ .hero .acts .btn{justify-content:center}
+ .hero .spec{position:relative}
+ .hero .spec .wrap{grid-template-columns:1fr 1fr}
+ .hero .spec div{padding:18px 0}
+ .hero .spec div+div{padding-left:0;border-left:0}
+ .hero .spec div:nth-child(even){padding-left:18px;border-left:1px solid rgba(255,255,255,.14)}
+ .hero .spec div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
+ .hero .spec b{font-size:24px}
+ section{padding:72px 0}
+ .h2{font-size:28px}
+ .lead{font-size:16px}
+ .head{flex-direction:column;align-items:flex-start;gap:20px;margin-bottom:32px}
+ .about .wrap,.q .wrap,.eqwrap,.nd .wrap,.ct .wrap{grid-template-columns:1fr;gap:40px}
+ .pgrid{grid-template-columns:1fr 1fr}
+ .pc .tx{padding:16px}
+ .pc h3{font-size:16px}
+ .pc dl{grid-template-columns:1fr;gap:0;font-size:13px}
+ .pc dt{margin-top:6px}
+ .eqwrap .ph{display:none}
+ .eq .hide{display:none}
+ .eq td,.eq th{padding:14px 8px}
+ .cert{grid-template-columns:1fr}
+ form{grid-template-columns:1fr;padding:24px}
+ form .full{grid-column:auto}
+ footer{padding-bottom:110px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
+ .mbar a{height:48px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:700;border:1px solid var(--line)}
+ .mbar a.b{background:var(--blue);color:#fff;border-color:var(--blue)}
+ .mnav{position:fixed;top:64px;left:0;right:0;z-index:19;background:var(--deep);color:#fff;padding:0 20px 20px}
+ .mnav.open{display:grid}
+ .mnav a{padding:15px 0;font-weight:600;border-bottom:1px solid #273246}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+ <symbol id="dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#"><span class="mk">HG</span><span>한결정밀<small>HANGYEOL PRECISION</small></span></a>
+ <nav class="nav" aria-label="주 메뉴"><a href="#about">회사소개</a><a href="#products">가공품목</a><a href="#equip">보유설비</a><a href="#quality">품질관리</a><a href="#contact">견적문의</a></nav>
+ <div class="lang"><a class="on" href="#">KOR</a><a href="#">ENG</a></div>
+ <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="#about">회사소개</a><a href="#products">가공품목</a><a href="#equip">보유설비</a><a href="#quality">품질관리</a><a href="#contact">견적문의</a><a href="#">ENG</a></nav>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="../../img/hg-hero.jpg" alt="CNC 엔드밀이 알루미늄 부품을 가공하는 모습">
+ <div class="wrap c">
+  <h1>정밀함은<br>공차로 증명합니다.</h1>
+  <p class="en">Hangyeol Precision Co., Ltd. · CNC Machining since 2003</p>
+  <div class="acts">
+   <a class="btn b" href="#contact">도면으로 견적 문의 <svg class="i"><use href="#arrow"/></svg></a>
+   <a class="btn w" href="#download"><svg class="i"><use href="#dl"/></svg>회사소개서 PDF</a>
+  </div>
+ </div>
+ <div class="spec"><div class="wrap">
+  <div><b>2003</b><span>설립 · 시흥 시화공단</span></div>
+  <div><b>±0.005mm</b><span>관리 공차</span></div>
+  <div><b>24대</b><span>CNC·MCT 보유 장비</span></div>
+  <div><b>98.7%</b><span>2026년 납기 준수율</span></div>
+ </div></div>
+</section>
+
+<section class="about" id="about"><div class="wrap">
+ <div>
+  <h2 class="h2">반도체 장비 부품,<br>20년 정밀가공 외길</h2>
+  <div class="body">
+   <p>한결정밀은 알루미늄·스테인리스·엔지니어링 플라스틱 소재의 정밀 부품을 가공합니다. 시제품 1개부터 월 3만 개 양산까지 같은 라인에서 맡습니다.</p>
+   <p>도면을 받으면 가공 가능 여부와 단가를 하루 안에 회신합니다. 공차가 까다로운 부품일수록 먼저 연락 주세요.</p>
+  </div>
+  <p class="sign">대표이사<b>이한결</b></p>
+ </div>
+ <div class="ph"><img src="../../img/hg-lathe.jpg" alt="CNC 선반 척에 물린 공작물과 절삭 공구" loading="lazy"></div>
+</div></section>
+
+<section class="prod" id="products"><div class="wrap">
+ <div class="head">
+  <div><h2 class="h2">가공품목</h2><p class="lead">자주 의뢰받는 부품 유형입니다. 도면이 있으면 유형과 상관없이 검토합니다.</p></div>
+  <a class="btn k" href="#contact">품목 문의 <svg class="i"><use href="#arrow"/></svg></a>
+ </div>
+ <div class="pgrid">
+  <div class="pc"><div class="ph"><img src="../../img/hg-part1.jpg" alt="도면 위에 놓인 플랜지형 가공 부품" loading="lazy"></div><div class="tx"><h3>플랜지·하우징</h3><dl><dt>소재</dt><dd>AL6061, SUS304</dd><dt>공차</dt><dd>±0.01mm</dd></dl></div></div>
+  <div class="pc"><div class="ph"><img src="../../img/hg-part2.jpg" alt="샤프트와 소형 기어 부품들" loading="lazy"></div><div class="tx"><h3>샤프트·핀</h3><dl><dt>소재</dt><dd>SUS303, S45C</dd><dt>공차</dt><dd>±0.005mm</dd></dl></div></div>
+  <div class="pc"><div class="ph"><img src="../../img/hg-mill.jpg" alt="페이스밀로 원형 부품 윗면을 가공하는 장면" loading="lazy"></div><div class="tx"><h3>지그·고정구</h3><dl><dt>소재</dt><dd>AL7075, SKD11</dd><dt>공차</dt><dd>±0.01mm</dd></dl></div></div>
+  <div class="pc"><div class="ph"><img src="../../img/hg-hero.jpg" alt="알루미늄 블록 포켓 가공" loading="lazy"></div><div class="tx"><h3>장비 프레임 블록</h3><dl><dt>소재</dt><dd>AL6061</dd><dt>최대</dt><dd>1,000 × 600mm</dd></dl></div></div>
+ </div>
+</div></section>
+
+<section class="eq" id="equip"><div class="wrap">
+ <div class="head"><div><h2 class="h2">보유설비</h2><p class="lead">2026년 12월 기준입니다. 5축 가공은 외주 없이 자체 장비로 합니다.</p></div></div>
+ <div class="eqwrap">
+  <table>
+   <thead><tr><th>장비</th><th class="hide">제조사·모델</th><th>가공 범위</th><th class="n">대수</th></tr></thead>
+   <tbody>
+    <tr><td>5축 머시닝센터</td><td class="hide">DMG MORI DMU 50</td><td>500 × 450 × 400</td><td class="n">2</td></tr>
+    <tr><td>수직 머시닝센터</td><td class="hide">두산 DNM 5700</td><td>1,050 × 570 × 510</td><td class="n">9</td></tr>
+    <tr><td>CNC 선반</td><td class="hide">현대위아 L230</td><td>Ø300 × 500</td><td class="n">8</td></tr>
+    <tr><td>자동선반</td><td class="hide">시티즌 L20</td><td>Ø20</td><td class="n">3</td></tr>
+    <tr><td>3차원 측정기</td><td class="hide">미쓰도요 CRYSTA-Apex</td><td>700 × 1,000 × 600</td><td class="n">1</td></tr>
+    <tr><td>와이어 컷</td><td class="hide">사딕 AQ400L</td><td>400 × 300 × 250</td><td class="n">1</td></tr>
+   </tbody>
+  </table>
+  <div class="ph"><img src="../../img/hg-shop.jpg" alt="공작기계가 늘어선 가공 현장" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section class="q" id="quality"><div class="wrap">
+ <div class="ph"><img src="../../img/hg-measure.jpg" alt="버니어 캘리퍼스로 치수를 재는 장면"></div>
+ <div>
+  <h2 class="h2">출하 전 전수 검사,<br>측정 성적서 기본 제공</h2>
+  <p class="lead">3차원 측정기로 주요 치수를 모두 재고, 측정 성적서를 부품과 같은 상자에 넣어 출하합니다.</p>
+  <div class="cert">
+   <div><b>ISO 9001:2015</b><span>품질경영시스템</span></div>
+   <div><b>ISO 14001:2015</b><span>환경경영시스템</span></div>
+   <div><b>벤처기업 확인</b><span>중소벤처기업부</span></div>
+   <div><b>기업부설연구소</b><span>한국산업기술진흥협회</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="nd" id="download"><div class="wrap">
+ <div>
+  <h3 class="subt">공지사항</h3>
+  <ul class="notice">
+   <li><a href="#">2027년 설 연휴 출하 일정 안내</a><time>2026.12.08</time></li>
+   <li><a href="#">5축 머시닝센터 1대 추가 도입</a><time>2026.10.21</time></li>
+   <li><a href="#">ISO 14001 인증 갱신 완료</a><time>2026.07.03</time></li>
+   <li><a href="#">하계 휴무 안내 (7.31–8.4)</a><time>2026.07.01</time></li>
+  </ul>
+ </div>
+ <div class="dl">
+  <div><h3>회사소개서 · 설비 목록</h3><p>PDF 12쪽 · 4.2MB · 2026년 12월판<br>구매 담당자 검토용으로 설비 사양과 인증서 사본을 담았습니다.</p></div>
+  <a class="btn b" href="#"><svg class="i"><use href="#dl"/></svg>카탈로그 다운로드</a>
+ </div>
+</div></section>
+
+<section class="ct" id="contact"><div class="wrap">
+ <div>
+  <h2 class="h2">견적문의</h2>
+  <p class="lead">도면(PDF, DWG, STEP)을 첨부해 주시면 영업일 1일 안에 회신합니다.</p>
+  <dl class="info">
+   <div><dt>전화</dt><dd>031-000-0000</dd></div>
+   <div><dt>팩스</dt><dd>031-000-0001</dd></div>
+   <div><dt>이메일</dt><dd>sales@hangyeol.example</dd></div>
+   <div><dt>주소</dt><dd>경기도 시흥시 공단1대로 000<br>시화공단 3다 000호</dd></div>
+  </dl>
+  <div class="map" aria-label="약도">
+   <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#cfd6e0" stroke-width="10" fill="none"><path d="M-10 60h420M-10 170h420M110-10v250M290-10v250"/></g><g stroke="#dde2ea" stroke-width="4" fill="none"><path d="M-10 115h420M200-10v250M40-10v250M360-10v250"/></g><rect x="214" y="124" width="62" height="34" fill="#14213a"/><text x="245" y="146" fill="#fff" font-size="12" font-family="Pretendard,sans-serif" text-anchor="middle" font-weight="700">한결정밀</text><text x="120" y="54" fill="#8a93a3" font-size="11" font-family="Pretendard,sans-serif">공단1대로</text></svg>
+   <a href="#">카카오맵에서 보기</a>
+  </div>
+ </div>
+ <form id="form">
+  <label>회사명<input required placeholder="(주)○○테크"></label>
+  <label>담당자<input required placeholder="성함·직함"></label>
+  <label>연락처<input required type="tel" placeholder="010-0000-0000"></label>
+  <label>이메일<input type="email" placeholder="name@company.com"></label>
+  <label>소재<select><option>알루미늄</option><option>스테인리스</option><option>탄소강</option><option>엔지니어링 플라스틱</option><option>기타</option></select></label>
+  <label>예상 수량<input placeholder="예: 시제품 5개, 이후 월 500개"></label>
+  <label class="full">도면 첨부<input type="file" accept=".pdf,.dwg,.dxf,.step,.stp,.igs"></label>
+  <label class="full">요청 사항<textarea placeholder="희망 납기, 후처리(아노다이징·열처리) 여부 등"></textarea></label>
+  <button class="btn b" type="submit">견적 요청 보내기 <svg class="i"><use href="#arrow"/></svg></button>
+  <p class="done" id="done" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="logo"><span class="mk">HG</span><span>한결정밀<small>HANGYEOL PRECISION</small></span></div>
+ (주)한결정밀 · 대표이사 이한결 · 사업자등록번호 000-00-00000<br>경기도 시흥시 공단1대로 000 · TEL 031-000-0000 · FAX 031-000-0001
+ <p class="note">이 페이지는 웹사이트 제작 레퍼런스용 가상 업체입니다. 상호·설비·인증·수치는 예시입니다.</p>
+</div></footer>
+
+<div class="mbar">
+ <a href="tel:0310000000"><svg class="i"><use href="#phone"/></svg>전화</a>
+ <a href="#download"><svg class="i"><use href="#dl"/></svg>카탈로그</a>
+ <a class="b" href="#contact"><svg class="i"><use href="#mail"/></svg>견적문의</a>
+</div>
+<script>
+const b=document.getElementById('burger'),mn=document.getElementById('mnav');
+b.onclick=()=>b.setAttribute('aria-expanded',mn.classList.toggle('open'));
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>mn.classList.remove('open'));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('done').textContent='레퍼런스 화면이라 실제로 전송되지 않습니다. 실제 사이트에서는 영업 담당 메일로 도면과 함께 접수됩니다.'};
+</script>
+</body>
+</html>
